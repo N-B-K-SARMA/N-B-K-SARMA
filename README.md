@@ -174,15 +174,15 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 22 May 2026 - To: 16 December 2026
+From: 22 May 2026 - To: 17 December 2026
 
-Total Time: 384 hrs 15 mins
+Total Time: 384 hrs 17 mins
 
-Lua               155 hrs 3 mins        >>>>>>>>>>---------------   38.22 %
+Lua               155 hrs 3 mins        >>>>>>>>>>---------------   38.21 %
 TypeScript        70 hrs 55 mins        >>>>---------------------   17.48 %
 Markdown          69 hrs 13 mins        >>>>---------------------   17.06 %
-JavaScript        27 hrs 44 mins        >>-----------------------   06.84 %
-Other             21 hrs 10 mins        >------------------------   05.22 %
+JavaScript        27 hrs 44 mins        >>-----------------------   06.83 %
+Other             21 hrs 14 mins        >------------------------   05.24 %
 ```
 
 <!--END_SECTION:waka-->
